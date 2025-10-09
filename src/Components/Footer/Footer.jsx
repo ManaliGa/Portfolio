@@ -16,7 +16,7 @@ const Footer = () => {
 
       <ul className='text-sm md:text-xl'>
         <li className="flex gap-5 items-center " >
-          <a href="githun.com" className="flex ml-1 mb-1" >
+          <a href="https://github.com/ManaliGa/" className="flex ml-1 mb-1" >
           <FaGithub color="black" size={30} className="mr-2 " /> Github.example
           </a>
         </li> 

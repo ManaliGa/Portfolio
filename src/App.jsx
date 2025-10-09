@@ -25,7 +25,7 @@ function App() {
 
       
 
-      <section id="contact" className="min-h-screen flex items-center justify-center bg-[#0a192f]">
+      <section id="contact" className=" flex items-center justify-center bg-[#0a192f]">
         <Footer />
       </section>
       
